@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mediathek Plus</title>
+<!-- Das Release-Repo heißt seit 2.1 „Mediathek-Plus“; GitHub Pages leitet alte Adressen nicht selbst weiter.
+     Diese Seite schickt …/MediathekExtractor-Releases/… samt ?… und #… (geteilte Filme und Listen) an den neuen Ort. -->
+<script>
+  const old = "/MediathekExtractor-Releases";
+  const p = location.pathname;
+  const path = p === old || p.startsWith(old + "/") ? "/Mediathek-Plus" + p.slice(old.length) : "/Mediathek-Plus/";
+  location.replace(path + location.search + location.hash);
+</script>
+</head>
+<body>
+<p>Weiter zu <a href="https://7hdmm9pp2w-code.github.io/Mediathek-Plus/">Mediathek Plus</a>.</p>
+</body>
+</html>
